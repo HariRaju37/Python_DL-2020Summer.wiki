@@ -1,5 +1,7 @@
 ## Lesson1: Basics of Python
 
+## Question1
+
 1. State differences between Python 2 and Python 3 version.
 Differences between Python 2 and Python 3:
 
@@ -46,6 +48,8 @@ print('Product of' ,a ,'and' ,b ,'is :',mul)
 print('Division of ',a ,'and' ,b ,'is :',div)
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Reverse.PNG)
+
+## Question3
 
 **3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex**
 
