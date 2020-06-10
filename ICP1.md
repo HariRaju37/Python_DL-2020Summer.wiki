@@ -28,3 +28,21 @@ In Python 2, default string type is ASCII. In Python 3, default String type is U
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Reverse.PNG)
+
+–Take two numbers from user and perform arithmetic operations on them.
+
+Code:
+
+a = int(input('Enter First number: '))
+b = int(input('Enter Second number: '))
+add = a + b
+dif = a - b
+mul = a * b
+div = a/b
+
+print('Sum of ',a ,'and' ,b ,'is :',add)
+print('Difference of ',a ,'and' ,b ,'is :',dif)
+print('Product of' ,a ,'and' ,b ,'is :',mul)
+print('Division of ',a ,'and' ,b ,'is :',div)
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Reverse.PNG)
