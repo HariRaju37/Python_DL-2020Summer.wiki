@@ -46,3 +46,16 @@ print('Product of' ,a ,'and' ,b ,'is :',mul)
 print('Division of ',a ,'and' ,b ,'is :',div)
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Reverse.PNG)
+
+**3.  Write a program that accepts a sentence and replace each occurrence of ‘python’ with ‘pythons’ without using regex**
+
+Code:
+string = input('enter string');
+result = ''
+for i in string:
+        if i == 'n':
+                i = 'ns'
+        result += i
+print(result)
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Replace.PNG)
