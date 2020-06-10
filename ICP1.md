@@ -21,9 +21,10 @@ In python 3, result will be float.
 
 In Python 2, default string type is ASCII. In Python 3, default String type is Unicode.
 
-Question2
+## Question2
 
-Write a python program for the following
+**Write a python program for the following**
 
 Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP1/Documentation/Reverse.PNG)
