@@ -32,3 +32,18 @@ Create a method called “string_alternative and pass the input string to it.
 In the created method definition, print the alternative characters from the string using string slice.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP2/Documentation/Alternative.PNG)
+
+## Question 3:
+
+**Write a python program to find the wordcountin a file for each line and thenprint the output.Finally store the output back to the file.**
+
+steps:
+
+Read input file in read mode.
+Create a dict object and store it in d
+Get the contents of the file into a string.
+Split the string and put in words list
+Loop each line and word using d
+Get all the keys and print the word count
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP2/Documentation/wordcount.PNG)
