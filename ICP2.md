@@ -5,10 +5,30 @@
 **Write a program, which reads weights (lbs.) of Nstudents into a list and convert these weights to kilograms in a separate list**
 
 steps:
+
 Enter the weights of students separated by space
+
 Split each student weight from user.
+
 Append all the student weights into a list created.
+
 Loop through each weight and convert it into kilograms.
+
 Print the final list 
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP2/Documentation/Convert%20lb%20to%20kg.PNG)
+
+
+## Question 2:
+
+**Write a program that returns every other char of a given string starting with first using a function named “string_alternative”**
+
+steps:
+
+Create a main function and read input from the user.
+
+Create a method called “string_alternative and pass the input string to it.
+
+In the created method definition, print the alternative characters from the string using string slice.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP2/Documentation/Alternative.PNG)
