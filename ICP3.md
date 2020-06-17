@@ -32,11 +32,11 @@ To find out links, looped through each of the a tag in the page and got href tag
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP3/Documentation/Task2.PNG)
 
-Question 3
+**Question 3**
 
 Numpy
 
-steps:
+**steps:**
 
 Created a random array with float values and with the size of 20
 
