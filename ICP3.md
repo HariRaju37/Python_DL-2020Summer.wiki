@@ -4,7 +4,7 @@
 
 Create a class Employee and perform OOPS operations
 
-Solution Steps:
+**Steps**:
 
 Created a class called Student with the properties name,family, salary and department and a class variable num_of_emps to get the count
 
@@ -18,3 +18,16 @@ created objects for Employee and FullTime_Employee class and called the methods 
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP3/Documentation/Task1.PNG)
 
+**Question 2**
+
+Web scraping of wiki page
+
+**steps**:
+
+Using the BeautifulSoup got the content of the page
+
+Got the title of the page with the id associated to the heading in the page.
+
+To find out links, looped through each of the a tag in the page and got href tag stored them in a file.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP3/Documentation/Task2.PNG)
