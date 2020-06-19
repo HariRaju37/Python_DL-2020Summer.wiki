@@ -20,4 +20,26 @@ Found the correlation between two columns survived and sex.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP4/Documentation/Task1.PNG)
 
+Question 2:
 
+Implement Naïve Bayes method using scikit-learn library
+
+steps:
+
+Created data frame from the given data set.
+
+Created X_Train and Y_Train frames for the model.
+
+Split the data into test and train for the model to train.
+
+Created GaussianNB() object model to implement Navy Bayes algorithm.
+
+Trained the model with Trained data.
+
+Found predictions using X_Test data.
+
+Found accuracy score from the test data and predicted data.
+
+Got classification report for the test and predicated data.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP4/Documentation/Task2.PNG)
