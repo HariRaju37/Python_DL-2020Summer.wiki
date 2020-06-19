@@ -1,14 +1,14 @@
 ### ICP4
 
-Introduction:
+**Introduction:**
 
 This ICP is about implementation of SVM and Navy Bayes algorithms.
 
-Question 1:
+**Question 1:**
 
 find the correlation between ‘survived’(target column) and ‘sex’ column for the Titanic use case in class.
 
-steps:
+**steps:**
 
 Created dataframes for the test and trained data files.
 
@@ -20,11 +20,11 @@ Found the correlation between two columns survived and sex.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP4/Documentation/Task1.PNG)
 
-Question 2:
+**Question 2:**
 
 Implement Naïve Bayes method using scikit-learn library
 
-steps:
+**steps:**
 
 Created data frame from the given data set.
 
@@ -43,3 +43,27 @@ Found accuracy score from the test data and predicted data.
 Got classification report for the test and predicated data.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP4/Documentation/Task2.PNG)
+
+**Question 3:**
+
+Implement linear SVMmethodusing scikit library
+
+**steps:**
+
+Created data frame from the given data set.
+
+Created X_Train and Y_Train frames for the model.
+
+Split the data into test and train for the model to train.
+
+Created SVC() object model to implement linear SVC algorithm.
+
+Trained the model with Trained data.
+
+Found predictions using X_Test data.
+
+Found accuracy score from the test data and predicted data.
+
+Got classification report for the test and predicated data.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP4/Documentation/Task3.PNG)
