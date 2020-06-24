@@ -22,4 +22,10 @@ Plotted scatter plot with the newly created data frame after removing outlier da
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP5/Documentation/Task1_gaf.PNG)
 
+**Output:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP5/Documentation/gaf_output1.PNG)
+
+
+
 
