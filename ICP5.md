@@ -28,6 +28,33 @@ Plotted scatter plot with the newly created data frame after removing outlier da
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP5/Documentation/gaf_output2.PNG)
 
+**Question 2:**
+
+Create Multiple Regression for the “wine quality” dataset. In this data set “quality” is the target label.Evaluate the model using RMSE and R2 score. 
+
+Procedure:
+Import the required libraries pandas, mat plot and numpy
+
+Import the winequality-red.csv dataset and create data frame out of it.
+
+Got the numeric_features from the data frame.
+
+By using the quality column got the correlation.
+
+Deleted null values.
+
+Remove missing values.
+
+Created model for linear regression.
+
+Split the data as train and test data.
+
+Trained the model with the train data.
+
+Got the R2 score and RMSE score.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP5/Documentation/Task2_winequality.PNG)
+
 
 
 
