@@ -1,0 +1,25 @@
+### ICP5:
+
+ICP5 is all about learning of Linear Model and Regression Model
+
+**Task 1:**
+
+Delete all the outlierdata for the GarageArea field (for the same data set in the use case: House Prices).
+
+**Procedure:**
+
+Import the necessary libraries pandas and mat plot
+
+Import train data set and create the data frame.
+
+imported mat plot library for plotting the scatter plot.
+
+Plotted scatter plot with the columns GarageArea and salePrice.
+
+Now removed outlier data considering garage area with greater than 334 and less than 576 and created new dataframe.
+
+Plotted scatter plot with the newly created data frame after removing outlier data.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP5/Documentation/Task1_gaf.PNG)
+
+
