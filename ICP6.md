@@ -78,3 +78,14 @@ Plotted the clusters with prediction data.
 
 https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a9a9edd2-3ae6-457c-905c-abe6002e4a85
 
+### References
+
+http://machinelearningmastery.com/machine-learning-in-python-step-by-step/
+
+http://scikit-learn.org/stable/auto_examples/linear_model/plot_ols.html
+
+https://www.analyticsvidhya.com/blog/2015/08/comprehensive-guide-regression/
+
+http://scikit-learn.org/stable/modules/clustering.html
+
+http://scikit-learn.org/stable/auto_examples/cluster/plot_kmeans_digits.html
