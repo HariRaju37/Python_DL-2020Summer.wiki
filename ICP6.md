@@ -49,5 +49,27 @@ found the score.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/3.PNG)
 
+**Task 3,4 and bonus questions:**
+
+Apply scaling,PCA and visualizations
+
+**steps**:
+
+Initialized scaler and passed the x data to fit into the model.
+
+got x_scaler model from transform() method.
+
+Initialized PCA object.
+
+Gotx_pca data and fit into the model.
+
+predicating the data with predict() method.
+
+Now found the score and we can see the reduction in the value of the score.
+
+Plotted the clusters with prediction data.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/4.PNG)
+
 
 
