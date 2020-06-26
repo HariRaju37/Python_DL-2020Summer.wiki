@@ -14,9 +14,20 @@ on the same dataset.
 Question 1:
 Implement KMeans, remove null values and find the number of clusters using elbow method.
 
-solution steps:
+steps:
+
+Imported CC.csv dataset in to the project
+
 Created data frame using the given data set.
-Found null values in the columns using isnull() method.
-removed the null values using mean() method.
-Now splitted the data into x and y with the required columns.
+
+Using isnull() method found the null values.
+
+Deleted the null values using mean() method.
+
+splitted the data into x and y with the required columns.
+
 Passed input data and plotted the graph using elbow method then concluded the number of clusters.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/1.PNG)
+
+
