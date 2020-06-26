@@ -33,4 +33,21 @@ Passed input data and plotted the graph using elbow method then concluded the nu
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/2.PNG)
 
+**Task2:**
+
+Calculate the silhouette score for the above clustering.
+
+**steps:**
+
+Created KMeans model and passed the x data.
+
+x data got to fit into the model.
+
+Predictied values passing x values.
+
+found the score.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/3.PNG)
+
+
 
