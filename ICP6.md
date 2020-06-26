@@ -73,5 +73,6 @@ Plotted the clusters with prediction data.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/3_1.PNG)
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/5.PNG)
 
 
