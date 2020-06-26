@@ -11,10 +11,11 @@ The objective of this ICP is about implementing KMeans algorithm and learning th
 with KMeans algorithm and then calculating the silhouette score for the above clustering and then apply feature scaling and PCA
 on the same dataset.
 
-Question 1:
+**Task1:**
+
 Implement KMeans, remove null values and find the number of clusters using elbow method.
 
-steps:
+**steps:**
 
 Imported CC.csv dataset in to the project
 
@@ -29,5 +30,7 @@ splitted the data into x and y with the required columns.
 Passed input data and plotted the graph using elbow method then concluded the number of clusters.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/1.PNG)
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/2.PNG)
 
 
