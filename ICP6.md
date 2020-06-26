@@ -1,7 +1,6 @@
 * ### Objective
 * ### Kmeans Algorithm
 * ### silhouette score
-* ### Issues
 * ### Panopto Recording
 * ### References
 
@@ -75,4 +74,7 @@ Plotted the clusters with prediction data.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP6/Documentation/5.PNG)
 
+### Panopto Recording
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a9a9edd2-3ae6-457c-905c-abe6002e4a85
 
