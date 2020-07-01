@@ -1,10 +1,10 @@
 ### Objective
 
-### Kmeans Algorithm
+### Tokeneization, POS
+ 
+### Entity Extraction
 
-### silhouette score
-
-### Bonus Task
+### Bigram, Tigram
 
 ### Panopto Recording
 
