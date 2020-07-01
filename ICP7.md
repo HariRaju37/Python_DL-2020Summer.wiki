@@ -65,3 +65,23 @@ Calculated score.
 **Output:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task1_output.PNG)
+
+**Task 2:**
+
+Extract google wiki page content to a text file using BeautifulSoup
+
+**Steps:**
+
+Hit the google wiki url with urllib.request.urlopen() method.
+
+Modify the source content with html parser using BeautifulSoup library.
+
+**Task 3:**
+
+Save the wiki page content into a text file
+
+Created a file called 'input.txt' and written the content of the wiki page got from 2nd question into it.
+
+**Code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task2.PNG)
