@@ -62,3 +62,6 @@ Calculated score.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task1_1.PNG)
 
+**Output:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task1_output.PNG)
