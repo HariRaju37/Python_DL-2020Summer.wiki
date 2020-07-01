@@ -91,3 +91,28 @@ Created a file called 'input.txt' and written the content of the wiki page got f
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task2_output.PNG)
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task2_inputfile.PNG)
+
+**Task 4:**
+
+Apply different word algorithms on the created file input.txt
+
+**Steps:**
+
+Imported nltk library and required packages.
+
+Applied word_tokenization and sentence_tokenization on the file.
+
+Applied POS using nltk.pos_tag() method after tokenization.
+
+Applied PorterStemmer, LancastersStemmer and SnowballStemmer algorithms.
+
+Applied Lemmatization on the tokenized content.
+
+Applied ngrams with count 3 on the tokenized content.
+
+Applied Name Entity Recognization.
+
+**Code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task3.PNG)
+
