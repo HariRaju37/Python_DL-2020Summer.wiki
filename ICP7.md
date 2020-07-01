@@ -116,3 +116,5 @@ Applied Name Entity Recognization.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task3.PNG)
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task3_1.PNG)
+
