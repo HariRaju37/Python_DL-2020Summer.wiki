@@ -124,3 +124,9 @@ Output:
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task3_stem_lemma_trigram.PNG)
 
+**References:**
+
+https://www.learnpython.org/
+
+http://www.w3resource.com/python-exercises/
+
