@@ -85,3 +85,7 @@ Created a file called 'input.txt' and written the content of the wiki page got f
 **Code:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task2.PNG)
+
+**Output:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task2_output.PNG)
