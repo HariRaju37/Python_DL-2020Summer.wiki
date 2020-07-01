@@ -124,6 +124,10 @@ Output:
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/Python/ICP7/Documentation/Task3_stem_lemma_trigram.PNG)
 
+**Panopto Recording**
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=604b16ff-3b01-4564-899d-abeb003bb36c
+
 **References:**
 
 https://www.learnpython.org/
