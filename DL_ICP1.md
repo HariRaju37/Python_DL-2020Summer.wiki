@@ -23,7 +23,7 @@ For the given code, added one more dense layer with input argument 30.
 
 Could see the increased in mapping parameters value 930.
 
-Loss score became 0.54 and accuracy is 0.72
+Loss score became 0.59 and accuracy is 0.72
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q1code.PNG)
 
