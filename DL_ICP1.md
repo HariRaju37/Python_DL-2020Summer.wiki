@@ -31,3 +31,28 @@ Loss score became 0.54 and accuracy is 0.72
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q1output.PNG)
 
+**Task 2:**
+
+Change the data source to Breast Cancerdataset * available in the source folder and make required changes
+
+**Steps:**
+
+Import the given csv file.
+
+split the data set with target column 'diagnosys' and created data.
+
+split the data into train and test data.
+
+Used label encoder to change the char target column value to numeric.
+
+Now created the Sequential() instance and added hidden layers to it.
+
+Fit the model with trained data.
+
+Found out the summary and evaluation
+
+Loss score is 0.14 and accuracy is 0.95
+
+**Code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q2code.PNG)
