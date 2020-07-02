@@ -56,3 +56,7 @@ Loss score is 0.14 and accuracy is 0.95
 **Code:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q2code.PNG)
+
+Output:
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q2output.PNG)
