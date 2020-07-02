@@ -90,3 +90,11 @@ Observed the loss score is 0.18 and accuracy is 0.96
 **Output:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q3output.PNG)
+
+**Panopto recording:**
+
+**References:**
+
+https://www.youtube.com/watch?v=yX8KuPZCAMo
+
+https://www.linkedin.com/pulse/list-useful-links-videos-slides-articles-deep-farshid-pirahansiah?articleId=6274891035365732352#comments-6274891035365732352&trk=prof-post
