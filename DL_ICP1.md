@@ -60,3 +60,32 @@ Loss score is 0.14 and accuracy is 0.95
 Output:
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q2output.PNG)
+
+**Task 3:**
+
+Normalize the data before feeding the data to the model and check how the normalization change your accuracy
+
+**Steps:**
+
+Imported the given csv file.
+
+split the data set with target column 'diagnosys' and created data.
+
+split the data into train and test data.
+
+Used label encoder to change the char target column value to numeric.
+
+Now created the Sequential() instance and added hidden layers to it.
+
+Fit the model with trained data.
+
+Before sending the trained and test data to model created standard scaler object and scaled the data using it.
+
+Observed the loss score is 0.13 and accuracy is 0.96
+
+**code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q3code.PNG)
+
+**Output:**
+
