@@ -51,7 +51,7 @@ Fit the model with trained data.
 
 Found out the summary and evaluation
 
-Loss score is 0.14 and accuracy is 0.95
+Loss score is 0.32 and accuracy is 0.91
 
 **Code:**
 
