@@ -89,3 +89,4 @@ Observed the loss score is 0.13 and accuracy is 0.96
 
 **Output:**
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q3output.PNG)
