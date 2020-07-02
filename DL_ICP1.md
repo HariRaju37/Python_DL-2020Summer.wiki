@@ -2,7 +2,7 @@
 
 ### Diabetes prediction
 
-### Keras Basics
+### Task 2 and Task 3
 
 ### Panopto Recording
 
@@ -92,6 +92,8 @@ Observed the loss score is 0.18 and accuracy is 0.96
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/Documentation/Q3output.PNG)
 
 **Panopto recording:**
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e4e9bec7-8431-4c63-8aa3-abec017c5275
 
 **References:**
 
