@@ -81,7 +81,7 @@ Fit the model with trained data.
 
 Before sending the trained and test data to model created standard scaler object and scaled the data using it.
 
-Observed the loss score is 0.13 and accuracy is 0.96
+Observed the loss score is 0.18 and accuracy is 0.96
 
 **code:**
 
