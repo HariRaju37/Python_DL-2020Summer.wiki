@@ -38,6 +38,7 @@ Plotted graph on that value which is 5th value in the class.
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
 
 
+
 **Task 3:**
 
 Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
@@ -47,6 +48,7 @@ Try to change the number of hidden layer and the activation to tanh or sigmoid a
 Added two hidden layers with activation tanh and sigmoid
 
 Found the loss has been reduced on large extent.
+
 
 
 **Task 4:**
