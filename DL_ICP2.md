@@ -1,6 +1,7 @@
 **Objective:**
 
-The objective of this ICP is to determine the Image Classification on the hand written digit data set
+The objective of this ICP is to determine the Image Classification on the hand written digit data set.
+
 
 **Task 1:**
 
@@ -23,7 +24,7 @@ Plotted graph for both loss and accuracy
 
 **Question 2:**
 
-plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data
+plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
 **Steps:**
 
@@ -35,6 +36,7 @@ Plotted graph on that value which is 9th value in the class.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
 
+
 **Question 3:**
 
 Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
@@ -45,6 +47,7 @@ Added two hidden layers with activation tanh and sigmoid
 
 Found the loss has been reduced on large extent.
 
+
 **Question 4:**
 
 Removed the scaling values from the given code
@@ -52,6 +55,5 @@ Removed the scaling values from the given code
 After removing the scaling, loss has been increased and the accuracy got reduced.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/3.PNG)
-
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/4.PNG)
