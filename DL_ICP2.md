@@ -22,6 +22,7 @@ Plotted graph for both loss and accuracy
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2_2.PNG)
 
 
+
 **Task2:**
 
 plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
@@ -37,7 +38,7 @@ Plotted graph on that value which is 5th value in the class.
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
 
 
-**Question 3:**
+**Task 3:**
 
 Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
@@ -48,7 +49,7 @@ Added two hidden layers with activation tanh and sigmoid
 Found the loss has been reduced on large extent.
 
 
-**Question 4:**
+**Task 4:**
 
 Removed the scaling values from the given code
 
