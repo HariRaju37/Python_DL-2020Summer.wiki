@@ -46,3 +46,6 @@ Added two hidden layers with activation tanh and sigmoid
 Found the loss has been reduced on large extent.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/3.PNG)
+
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/4.PNG)
