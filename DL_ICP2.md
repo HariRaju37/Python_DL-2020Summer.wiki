@@ -34,3 +34,15 @@ Applied predict_classes on the 20th index value of test data
 Plotted graph on that value which is 9th value in the class.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
+
+Question 3:
+
+Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
+
+Solution:
+
+Added two hidden layers with activation tanh and sigmoid
+
+Found the loss has been reduced on large extent.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/3.PNG)
