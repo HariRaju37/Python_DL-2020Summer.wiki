@@ -22,17 +22,17 @@ Plotted graph for both loss and accuracy
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2_2.PNG)
 
 
-**Question 2:**
+**Task2:**
 
 plot one of the images in the test data, and then do inferencing to check what is the prediction of the model on that single image in the test data
 
 **Steps:**
 
-Took 20th index value of the test data to find out the predictions.
+Took 10th index value of the test data to find out the predictions.
 
-Applied predict_classes on the 20th index value of test data
+Applied predict_classes on the 10th index value of test data
 
-Plotted graph on that value which is 9th value in the class.
+Plotted graph on that value which is 5th value in the class.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
 
