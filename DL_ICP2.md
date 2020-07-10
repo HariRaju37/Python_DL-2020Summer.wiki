@@ -1,12 +1,12 @@
-Objective:
+**Objective:**
 
-This ICP is about Image Classification on the hand written digit data set
+The objective of this ICP is to determine the Image Classification on the hand written digit data set
 
-Question 1:
+**Task 1:**
 
 using the history object in the source code, plot the loss and accuracy for both training data and validation data.
 
-Solution:
+**Steps:**
 
 Take accuracy and value_accuracy and plotted the graph.
 
@@ -14,18 +14,18 @@ For loss, take loss and loss values using the history object from given code to 
 
 Plotted graph for both loss and accuracy
 
-Output:
+**Output:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2.PNG)
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2_2.PNG)
 
 
-Question 2:
+**Question 2:**
 
 plot one of the images in the test data, and then do inferencing to check what isthe prediction of the model on that single image in the test data
 
-Steps:
+**Steps:**
 
 Took 20th index value of the test data to find out the predictions.
 
@@ -35,15 +35,21 @@ Plotted graph on that value which is 9th value in the class.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
 
-Question 3:
+**Question 3:**
 
 Try to change the number of hidden layer and the activation to tanh or sigmoid and see what happens
 
-Solution:
+**Steps:**
 
 Added two hidden layers with activation tanh and sigmoid
 
 Found the loss has been reduced on large extent.
+
+**Question 4:**
+
+Removed the scaling values from the given code
+
+After removing the scaling, loss has been increased and the accuracy got reduced.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/3.PNG)
 
