@@ -18,4 +18,6 @@ Output:
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2.PNG)
 
+https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/2_2.PNG
+
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP2/Documentation/1.PNG)
