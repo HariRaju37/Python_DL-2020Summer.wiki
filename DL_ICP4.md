@@ -13,11 +13,11 @@
 
 ICP 4 is about image Classification with CNN by Training the and Evaluating the model.
 
-Task 1:
+**Task 1:**
 
 Follow the instructions given(for a)and then report how the performance changed.
 
-Steps:
+**Steps:**
 
 Import required libraries keras, cifar10, numpy
 
@@ -55,12 +55,13 @@ metric used is accuracy
 
 Accuracy is 10.51%
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/1.PNG)
 
-Task 2:
+**Task 2:**
 
 predict the first 4 image of the test data. Then, print the actual label for those 4 images
 
-Steps:
+**Steps:**
 
 Find predicated value using model.predict by passing the test image
 
@@ -72,12 +73,13 @@ Find the actual value
 
 Finally get the actual prediction and predicted prediction
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/2.PNG)
 
-Task 3:
+**Task 3:**
 
 Visualize Loss and Accuracy using the history object
 
-Steps:
+**Steps:**
 
 Get the history object by passing the train and test object to model.fit()
 
@@ -87,21 +89,24 @@ For loss, take loss and loss values using the history object from given code to 
 
 Plotted graph for both loss and accuracy
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/3.PNG)
 
-Bonus Question:
+**Bonus Question:**
 
 Program the question 2 using the saved mode
 
-Steps:
+**Steps:**
 
 Save the model from the question 1
 
 Find predicated value using model.predict by passing the test image
 
-Find predict class using model,predict_classes to the same test image
+Find predict class using model predict_classes to the same test image
 
 Loop through the above steps for the range of 4
 
 Find the actual value
 
 Finally get the actual prediction and predicted prediction
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/5.PNG)
