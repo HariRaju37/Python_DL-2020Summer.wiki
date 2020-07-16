@@ -7,6 +7,7 @@
 ### References
 
 
+
 **Objective:**
 
 The Objective of this ICP is to learn the types of ANNs and Recurrent Neural Network.
@@ -58,3 +59,23 @@ plotted the accuracy
 **Output:**
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task2output.PNG)
+
+
+**Task3:**
+
+Apply the code on 20_newsgroup data set we worked in the previous classes
+
+Imported the fetch_20newsgroups dataset
+
+Run the given code on the fetch_20newsgroups dataset.
+
+Found the accuracy.
+
+**Code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task3code.PNG)
+
+**Output:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task3output.PNG)
+
