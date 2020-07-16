@@ -79,3 +79,17 @@ Found the accuracy.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task3output.PNG)
 
+
+Panopto recording:
+
+
+
+References:
+
+https://towardsdatascience.com/tagged/word2vec
+
+https://medium.com/@Aj.Cheng/word2vec-3b2cc79d674
+
+https://medium.com/tag/word2vec
+
+https://www.analyticsvidhya.com/blog/2017/06/word-embeddings-count-word2veec/
