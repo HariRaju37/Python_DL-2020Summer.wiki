@@ -29,5 +29,10 @@ The activation function should be softmax instead of sigmoid
 
 **Code:**
 
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task1code.PNG)
+
+Output:
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task1output.PNG)
 
 
