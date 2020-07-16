@@ -6,8 +6,11 @@
 
 ### References
 
+
 **Objective:**
+
 The Objective of this ICP is to learn the types of ANNs and Recurrent Neural Network.
+
 
 **Sentiment Analysis on the imdb dataset**:
 
@@ -36,3 +39,22 @@ Output:
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task1output.PNG)
 
 
+**Task2:**
+
+Add embedding layer to the model, did you experience any improvement?
+
+**Steps:**
+
+Imported Embedding from keras layers.
+
+Added Embedding hidden layer
+
+plotted the accuracy
+
+**Code:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task2code.PNG)
+
+**Output:**
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task2output.PNG)
