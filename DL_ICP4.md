@@ -89,7 +89,7 @@ For loss, take loss and loss values using the history object from given code to 
 
 Plotted graph for both loss and accuracy
 
-![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/3.PNG)
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/4.PNG)
 
 **Bonus Question:**
 
