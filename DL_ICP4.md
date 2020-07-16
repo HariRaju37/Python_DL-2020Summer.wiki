@@ -110,3 +110,19 @@ Find the actual value
 Finally get the actual prediction and predicted prediction
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP4/Documentation/5.PNG)
+
+### Panopto Recording
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a428ec4a-5730-44ae-86fe-abfa016df0ea
+
+### ### References
+
+http://www.wildml.com/2015/12/implementing-a-cnn-for-text-classification-in-tensorflow
+
+https://towardsdatascience.com/a-walkthrough-of-convolutional-neural-network-7f474f91d7bd
+
+http://cs231n.github.io/convolutional-networks/
+
+https://www.youtube.com/watch?v=AgkfIQ4IGaM
+
+https://adeshpande3.github.io/adeshpande3.github.io/A-Beginner's-Guide-To-Understanding-Convolutional-Neural-Networks/
