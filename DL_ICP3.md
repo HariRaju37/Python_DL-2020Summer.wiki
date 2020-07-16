@@ -1,0 +1,33 @@
+### Objective
+
+### Sentiment Analysis on imdb dataset
+
+### Panopto Recording
+
+### References
+
+**Objective:**
+The Objective of this ICP is to learn the types of ANNs and Recurrent Neural Network.
+
+**Sentiment Analysis on the imdb dataset**:
+
+Three tasks were given for the given use case
+
+**Task1:**
+
+In the code provided,there are three mistake which stop the code to get run successfully; find those mistakes and explain why they need to be corrected to be able to get the code run.
+
+**Steps:**
+
+There are three mistakes which needs to be corrected to execute the code properly.
+
+Give the vale for input_dim variable. The input dimension should be 2000.
+
+The output neurons should be 3 as there are three values in the target column of the dataset
+
+The activation function should be softmax instead of sigmoid
+
+**Code:**
+
+
+
