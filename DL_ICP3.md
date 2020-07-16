@@ -80,11 +80,12 @@ Found the accuracy.
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP3/Documentation/Task3output.PNG)
 
 
-Panopto recording:
+**Panopto recording:**
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=48bb9b33-af7b-4985-a1fd-abfa002dabfd
 
 
-
-References:
+**References:**
 
 https://towardsdatascience.com/tagged/word2vec
 
