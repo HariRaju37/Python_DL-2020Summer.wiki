@@ -104,3 +104,18 @@ Plotted graph for both loss and accuracy.
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/bonus.PNG)
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/bonus_1.PNG)
+
+**Panopto Recording:**
+
+https://umkc.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=a428ec4a-5730-44ae-86fe-abfa016df0ea
+
+
+**References:**
+
+https://stackoverflow.com/questions/47788799/grid-search-the-number-of-hidden-layers-with-keras
+
+https://medium.com/@erikhallstrm/hello-world-rnn-83cd7105b767
+
+https://towardsdatascience.com/exploring-activation-functions-for-neural-networks-73498da59b02
+
+https://medium.com/lingvo-masino/introduction-to-recurrent-neural-network-d77a3fe2c56c
