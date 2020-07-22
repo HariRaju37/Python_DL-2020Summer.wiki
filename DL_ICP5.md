@@ -62,11 +62,11 @@ found the accuracy for the tuned parameters.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/2.PNG)
 
-Task 3:
+**Task 3:**
 
 Apply the code on spam data set available in the source code.
 
-Steps:
+**Steps:**
 
 Used spam data set to create data frame.
 
@@ -83,3 +83,24 @@ Initialized model and compiled.
 Found the accuracy and loss.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/3.PNG)
+
+
+**Bonus Question:**
+
+Visualize Loss and Accuracy
+
+**Steps:**
+
+Plotted loss and accuracy plots for both question 1 and 3.
+
+Get the history object by passing the train and test object to model.fit()
+
+Take accuracy and value_accuracy and plotted the graph.
+
+For loss, take loss and loss values using the history object from given code to plot object.
+
+Plotted graph for both loss and accuracy.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/bonus.PNG)
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/bonus_1.PNG)
