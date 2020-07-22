@@ -1,1 +1,61 @@
-,
+### Objective
+### Sentiment Analysis on Twitter data
+### Grid Search
+### Bonus Question
+### Panopto recording
+### References
+
+
+Objective:
+The objective of this ICP is about sentimental analysis on twitter data using Artificial Neural Network and Recurrent Neural Network
+
+Sentiment Analysis on Twitter Data:
+
+Task1: 
+Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
+
+Steps:
+Import the required libraries.
+
+Read the CSV file using pandas data frame.
+
+Take only necessary two columns in the data frame.
+
+Replace the special characters in the text data.
+
+Convert the text data into lower case.
+
+Maximum features taken is 2000.
+
+Use tokenizer and perform fit to text and text to sequence methods on the text data.
+
+Initialized the sequential layer
+
+Added the embedded layer, dropout is 0.2 and output layer is softmax
+
+Loss used is categorical_crossentropy, the optimizer is Adam and Metics is accuracy.
+
+Converting the categorical Y data to the numerical format and split it into test and train data.
+
+Called the model Fit on the train data to calculate accuracy and loss values.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/1.PNG)
+
+
+**Grid Search:**
+
+Task 2:
+
+Apply GridSearchCV on the source code provided in the class
+
+Steps:
+
+Same steps were followed as Task1 but the model used here is KerasClassifier.
+
+Used the grid search CV to find out the best hyper parameters to train the model.
+
+Initialized the Grid Search Model with the above parameters while fitting the model on the train data.
+
+found the accuracy for the tuned parameters.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/2.PNG)
