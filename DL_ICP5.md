@@ -6,12 +6,14 @@
 ### References
 
 
-Objective:
+**Objective**:
+
 The objective of this ICP is about sentimental analysis on twitter data using Artificial Neural Network and Recurrent Neural Network
 
-Sentiment Analysis on Twitter Data:
+**Sentiment Analysis on Twitter Data:**
 
-Task1: 
+**Task1:** 
+
 Save the model and use the saved model to predict on new text data (ex, “A lot of good things are happening. We are respected again throughout the world, and that's a great thing.@realDonaldTrump”)
 
 Steps:
@@ -44,11 +46,11 @@ Called the model Fit on the train data to calculate accuracy and loss values.
 
 **Grid Search:**
 
-Task 2:
+**Task 2:**
 
-Apply GridSearchCV on the source code provided in the class
+**Apply GridSearchCV on the source code provided in the class**
 
-Steps:
+**Steps:**
 
 Same steps were followed as Task1 but the model used here is KerasClassifier.
 
@@ -59,3 +61,25 @@ Initialized the Grid Search Model with the above parameters while fitting the mo
 found the accuracy for the tuned parameters.
 
 ![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/2.PNG)
+
+Task 3:
+
+Apply the code on spam data set available in the source code.
+
+Steps:
+
+Used spam data set to create data frame.
+
+Removed unnecessary columns.
+
+Removed special characters from text data.
+
+Converted text data into integer using Label Encoder.
+
+Split the data into train and test data.
+
+Initialized model and compiled.
+
+Found the accuracy and loss.
+
+![](https://github.com/HariRaju37/Python_DL-2020Summer/blob/master/DeepLearning/DL_ICP5/Documentation/3.PNG)
