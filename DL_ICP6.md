@@ -1,3 +1,14 @@
+### Objective
+
+### Reconstructing the Image
+
+### Bonus Question
+
+### Panopto Recording
+
+### References
+
+
 **Objective:**
 
 This ICP is about Simple autoencoder-Reconstructing and Stacked autoencoder
